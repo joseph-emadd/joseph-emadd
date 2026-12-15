@@ -53,7 +53,7 @@ B.Sc. Computer Science student at **Modern Academy** (AI & Data Science major), 
 
 AI monitoring for construction sites: a 360° camera captures site visits, and the system checks columns and cracks and reports progress on a web dashboard. I trained YOLO11 segmentation models for concrete columns (mask mAP50 0.93) and concrete damage (mAP50 ~0.86), and wrote the code that measures column tilt and finds cracks per column.
 
-`YOLO11` `OpenCV` `PyTorch` `Flutter` · Team of 5
+`YOLO11` `OpenCV` `PyTorch` `Flutter` · Team of 5 · [**View Repository →**](https://github.com/joseph-emadd/Smart-Vision_360)
 
 ---
 
