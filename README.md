@@ -69,7 +69,7 @@ Real-time taxi demand and anomaly detection pipeline. PySpark cleans 4.09 millio
 ### ⚽ Football Player & Referee Detection and Tracking
 **Computer Vision · Team Leader**
 
-YOLO11n trained on 480 labeled frames (7,920 boxes) to detect players, goalkeepers and referees, after validating every label and splitting 80/20. ByteTrack then follows each detection across a match video.
+YOLO11s trained on 600 labeled frames (9,939 boxes) to detect players, goalkeepers and referees: validation mAP50 0.87, with every class between 0.86 and 0.88. ByteTrack then follows each detection across a match video.
 
 `YOLO11` `ByteTrack` `PyTorch` `OpenCV` · [**View Repository →**](https://github.com/joseph-emadd/Player-And-Refree-Detection)
 
