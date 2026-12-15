@@ -21,14 +21,14 @@
 
 ## 👋 About Me
 
-B.Sc. Computer Science student at **Modern Academy** (AI & Data Science major), building projects across **machine learning, computer vision, and Big Data**. I led the team on both of my main projects below, and I'm looking for an AI / Data Science internship.
+B.Sc. Computer Science student at **Modern Academy** (AI & Data Science major), building projects across **machine learning, computer vision, Big Data, and dashboards**. I led the team on three of the projects below, and I'm looking for an AI / Data Science internship or trainee role.
 
 <div align="center">
 
-![Trips](https://img.shields.io/badge/NYC_trips_processed-~4M-6366f1?style=flat-square)
+![Trips](https://img.shields.io/badge/NYC_trips_cleaned-4.09M-6366f1?style=flat-square)
 ![Stream](https://img.shields.io/badge/Simulated_stream-~1000_trips%2Fmin-8b5cf6?style=flat-square)
-![Models](https://img.shields.io/badge/Regression_models_compared-16-a855f7?style=flat-square)
-![R2](https://img.shields.io/badge/Best_R%C2%B2-0.988-d946ef?style=flat-square)
+![Columns](https://img.shields.io/badge/Column_segmentation-mAP50_0.93-a855f7?style=flat-square)
+![Churn](https://img.shields.io/badge/Churn_classifiers_compared-13-d946ef?style=flat-square)
 
 </div>
 
@@ -39,19 +39,28 @@ B.Sc. Computer Science student at **Modern Academy** (AI & Data Science major), 
 | Area | Tools |
 |---|---|
 | **Languages** | <img src="https://skillicons.dev/icons?i=py,cpp,java,dart" /> ![SQL](https://img.shields.io/badge/SQL-4B5563?style=flat) |
-| **ML & Vision** | <img src="https://skillicons.dev/icons?i=sklearn,pytorch,opencv,pandas,numpy" /> |
+| **ML & Vision** | <img src="https://skillicons.dev/icons?i=sklearn,tensorflow,pytorch,opencv,pandas,numpy" /> |
 | **Big Data** | <img src="https://skillicons.dev/icons?i=hadoop,spark,kafka,docker" /> ![Flink](https://img.shields.io/badge/Flink-E6526F?style=flat&logo=apacheflink&logoColor=white) |
-| **Viz & BI** | ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white) ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black) |
+| **Viz & BI** | ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white) ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black) ![Excel](https://img.shields.io/badge/Excel-217346?style=flat&logo=microsoftexcel&logoColor=white) |
 | **Mobile & Tools** | <img src="https://skillicons.dev/icons?i=flutter,firebase,git,github" /> |
 
 ---
 
 ## 🚀 Featured Projects
 
+### 🏗️ Smart Vision 360 (Graduation Project, in progress)
+**Computer Vision · Team Leader & AI Lead**
+
+AI monitoring for construction sites: a 360° camera captures site visits, and the system checks columns and cracks and reports progress on a web dashboard. I trained YOLO11 segmentation models for concrete columns (mask mAP50 0.93) and concrete damage (mAP50 ~0.86), and wrote the code that measures column tilt and finds cracks per column.
+
+`YOLO11` `OpenCV` `PyTorch` `Flutter` · Team of 5
+
+---
+
 ### 🚕 NYC TaxiGuard
 **Big Data · Team Leader**
 
-Real-time taxi demand and anomaly detection pipeline. Spark handles batch analysis over ~4 million trips, Kafka + Flink produce real-time demand windows and basic anomaly detection on a simulated stream of ~1,000 trips/minute, and a live Streamlit dashboard shows an interactive taxi-zone map.
+Real-time taxi demand and anomaly detection pipeline. PySpark cleans 4.09 million trips (191K invalid records removed) and builds a historical demand baseline; Kafka + Flink compute one-minute demand windows and flag unusual trips on a simulated stream of ~1,000 trips/minute; a live Streamlit dashboard shows an interactive taxi-zone map.
 
 `HDFS` `Spark` `Kafka` `Flink` `Streamlit` · [**View Repository →**](https://github.com/joseph-emadd/NYC-Taxi-Big-Data)
 
@@ -60,18 +69,27 @@ Real-time taxi demand and anomaly detection pipeline. Spark handles batch analys
 ### ⚽ Football Player & Referee Detection and Tracking
 **Computer Vision · Team Leader**
 
-YOLO11n trained for 100 epochs at 640x640 to detect players, goalkeepers and referees (label validation, 80/20 train/validation split). ByteTrack tracks them across match video and generates tracked output videos.
+YOLO11n trained on 480 labeled frames (7,920 boxes) to detect players, goalkeepers and referees, after validating every label and splitting 80/20. ByteTrack then follows each detection across a match video.
 
 `YOLO11` `ByteTrack` `PyTorch` `OpenCV` · [**View Repository →**](https://github.com/joseph-emadd/Player-And-Refree-Detection)
 
 ---
 
-### 🎓 Student Performance Prediction
+### 📊 Velora Sales Dashboard
+**Data Analysis · Excel**
+
+Interactive dashboard over 8,314 order lines (2021–2024) built with 21 pivot tables, year/month slicers and a US state map. It shows that Furniture brings about a third of sales but under 8% of profit, and that Tables and Bookcases lose money.
+
+`Excel` `Pivot Tables` `Slicers` · [**View Repository →**](https://github.com/joseph-emadd/Sales_Dashboard)
+
+---
+
+### 🏦 Bank Customer Churn & ANN Models
 **Machine Learning · Kaggle**
 
-Compared 16 regression models, from Linear, Ridge and Lasso to XGBoost, LightGBM and CatBoost. Linear Regression scored best (R² = 0.988, MAE = 1.65).
+Bank churn: 13 classifiers compared on 10K customers, with SMOTE for the 80/20 class imbalance. ANNs in Keras: heart failure prediction (88% test accuracy) and 3-class student dropout prediction on 76K rows (82%).
 
-`Scikit-learn` `XGBoost` `LightGBM` `CatBoost` · [**View on Kaggle →**](https://www.kaggle.com/code/josephemadd/student-performance-prediction-regression)
+`Scikit-learn` `XGBoost` `CatBoost` `TensorFlow/Keras` · [**Churn →**](https://www.kaggle.com/code/josephemadd/churn-modeling-prediction-classification) · [**Heart →**](https://www.kaggle.com/code/josephemadd/heart-failure-prediction-using-ann) · [**Dropout →**](https://www.kaggle.com/code/josephemadd/academic-success-with-ann)
 
 ---
 
@@ -89,7 +107,7 @@ Compared 16 regression models, from Linear, Ridge and Lasso to XGBoost, LightGBM
 
 ## 💬 Ask Me About
 
-Big Data pipelines (Spark, Kafka, Flink) · object detection and tracking with YOLO · comparing ML models on tabular data · competitive programming (ICPC community)
+Big Data pipelines (Spark, Kafka, Flink) · YOLO detection, segmentation and tracking · comparing ML models on tabular data · Excel dashboards · competitive programming (ICPC community)
 
 ---
 
