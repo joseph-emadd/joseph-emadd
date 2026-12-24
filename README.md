@@ -39,8 +39,8 @@ Final-year B.Sc. Computer Science student at **Modern Academy**, specializing in
 | Area | Tools |
 |---|---|
 | **Languages** | <img src="https://skillicons.dev/icons?i=py,cpp,java,dart" /> ![SQL](https://img.shields.io/badge/SQL-4B5563?style=flat) |
-| **ML & Vision** | <img src="https://skillicons.dev/icons?i=sklearn,tensorflow,pytorch,opencv,pandas,numpy" /> |
-| **Big Data** | <img src="https://skillicons.dev/icons?i=hadoop,spark,kafka,docker" /> ![Flink](https://img.shields.io/badge/Flink-E6526F?style=flat&logo=apacheflink&logoColor=white) |
+| **ML & Vision** | <img src="https://skillicons.dev/icons?i=sklearn,tensorflow,pytorch,opencv" /> ![pandas](https://img.shields.io/badge/pandas-150458?style=flat&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white) |
+| **Big Data** | <img src="https://skillicons.dev/icons?i=kafka,docker" /> ![Hadoop](https://img.shields.io/badge/Hadoop-FFCC00?style=flat&logo=apachehadoop&logoColor=black) ![Spark](https://img.shields.io/badge/Spark-E25A1C?style=flat&logo=apachespark&logoColor=white) ![Flink](https://img.shields.io/badge/Flink-E6526F?style=flat&logo=apacheflink&logoColor=white) |
 | **Viz & BI** | ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white) ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black) ![Excel](https://img.shields.io/badge/Excel-217346?style=flat&logo=microsoftexcel&logoColor=white) |
 | **Mobile & Tools** | <img src="https://skillicons.dev/icons?i=flutter,firebase,git,github" /> |
 
