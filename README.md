@@ -21,13 +21,13 @@
 
 ## 👋 About Me
 
-B.Sc. Computer Science student at **Modern Academy** (AI & Data Science major), building projects across **machine learning, computer vision, Big Data, and dashboards**. I led the team on three of the projects below, and I'm looking for an AI / Data Science internship or trainee role.
+Final-year B.Sc. Computer Science student at **Modern Academy**, specializing in AI & Data Science, building projects across **machine learning, computer vision, Big Data, and dashboards**. I led the team on three of the projects below, and I'm looking for an AI / Data Science internship or trainee role.
 
 <div align="center">
 
 ![Trips](https://img.shields.io/badge/NYC_trips_cleaned-4.09M-6366f1?style=flat-square)
-![Stream](https://img.shields.io/badge/Simulated_stream-~1000_trips%2Fmin-8b5cf6?style=flat-square)
-![Columns](https://img.shields.io/badge/Column_segmentation-mAP50_0.93-a855f7?style=flat-square)
+![Stream](https://img.shields.io/badge/Simulated_stream-~10_trips%2Fsec-8b5cf6?style=flat-square)
+![Columns](https://img.shields.io/badge/Column_segmentation-test_mAP50_0.82-a855f7?style=flat-square)
 ![Churn](https://img.shields.io/badge/Churn_classifiers_compared-13-d946ef?style=flat-square)
 
 </div>
@@ -51,16 +51,16 @@ B.Sc. Computer Science student at **Modern Academy** (AI & Data Science major), 
 ### 🏗️ Smart Vision 360 (Graduation Project, in progress)
 **Computer Vision · Team Leader & AI Lead**
 
-AI monitoring for construction sites: a 360° camera captures site visits, and the system checks columns and cracks and reports progress on a web dashboard. I trained YOLO11 segmentation models for concrete columns (mask mAP50 0.93) and concrete damage (mAP50 ~0.86), and wrote the code that measures column tilt and finds cracks per column.
+AI monitoring for construction sites: a 360° camera captures site visits, and the system checks columns and cracks and reports progress on a web dashboard. I trained YOLO26m-seg to segment concrete columns (mask mAP50 0.82 on 74 test photos of scenes kept out of training) and deployed it as a web demo. I also trained a YOLO11 crack segmentation model and wrote the code that measures column tilt and finds cracks per column.
 
-`YOLO11` `OpenCV` `PyTorch` `Flutter` · Team of 5 · [**View Repository →**](https://github.com/joseph-emadd/Smart-Vision_360)
+`YOLO26` `YOLO11` `OpenCV` `PyTorch` `Streamlit` · Team of 5 · [**Live Demo →**](https://smart-vision-360.streamlit.app/) · [**View Repository →**](https://github.com/joseph-emadd/Smart-Vision_360)
 
 ---
 
 ### 🚕 NYC TaxiGuard
 **Big Data · Team Leader**
 
-Real-time taxi demand and anomaly detection pipeline. PySpark cleans 4.09 million trips (191K invalid records removed) and builds a historical demand baseline; Kafka + Flink compute one-minute demand windows and flag unusual trips on a simulated stream of ~1,000 trips/minute; a live Streamlit dashboard shows an interactive taxi-zone map.
+Real-time taxi demand and anomaly detection pipeline. PySpark cleans 4.09 million trips (191K invalid records removed) and builds a historical demand baseline; Kafka + Flink compute one-minute demand windows and flag unusual trips on a simulated stream of about 10 trips per second; a live Streamlit dashboard shows an interactive taxi-zone map.
 
 `HDFS` `Spark` `Kafka` `Flink` `Streamlit` · [**View Repository →**](https://github.com/joseph-emadd/NYC-Taxi-Big-Data)
 
@@ -71,7 +71,7 @@ Real-time taxi demand and anomaly detection pipeline. PySpark cleans 4.09 millio
 
 YOLO11s trained on 600 labeled frames (9,939 boxes) to detect players, goalkeepers and referees: validation mAP50 0.87, with every class between 0.86 and 0.88. ByteTrack then follows each detection across a match video.
 
-`YOLO11` `ByteTrack` `PyTorch` `OpenCV` · [**View Repository →**](https://github.com/joseph-emadd/Player-And-Refree-Detection)
+`YOLO11` `ByteTrack` `PyTorch` `OpenCV` · [**View Repository →**](https://github.com/joseph-emadd/Player-And-Referee-Detection)
 
 ---
 
@@ -87,7 +87,7 @@ Interactive dashboard over 8,314 order lines (2021–2024) built with 21 pivot t
 ### 🏦 Bank Customer Churn & ANN Models
 **Machine Learning · Kaggle**
 
-Bank churn: 13 classifiers compared on 10K customers, with SMOTE for the 80/20 class imbalance. ANNs in Keras: heart failure prediction (88% test accuracy) and 3-class student dropout prediction on 76K rows (82%).
+Bank churn: 13 classifiers compared on 10K customers, with SMOTE applied to the training data only. CatBoost performed best (F1 0.63, precision 0.71) on 2,000 held-out customers. ANNs in Keras: heart failure prediction (88% test accuracy) and 3-class student dropout prediction on 76K rows (82%).
 
 `Scikit-learn` `XGBoost` `CatBoost` `TensorFlow/Keras` · [**Churn →**](https://www.kaggle.com/code/josephemadd/churn-modeling-prediction-classification) · [**Heart →**](https://www.kaggle.com/code/josephemadd/heart-failure-prediction-using-ann) · [**Dropout →**](https://www.kaggle.com/code/josephemadd/academic-success-with-ann)
 
